@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.71.2",
-    "@getbrevo/brevo": "^3.0.1",
+    "@getbrevo/brevo": "^6.2.0",
     "@prisma/adapter-pg": "^7.1.0",
     "@prisma/client": "^5.22.0",
     "@prisma/engines": "^5.22.0",
